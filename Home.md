@@ -14,5 +14,10 @@ In order to do so goto [this page](https://chromedriver.storage.googleapis.com/i
 Currently Pynsta can only be used with Instagram, but creating features for other websites is planned for the future.
 ## Instagram:
 
-### The first step to work with Pynsta is to import the Instagram function from Pynsta.  In order to do so, write the following:
-#> from pynsta.pysta import Insta  
+### The first step to working with Pynsta is to import the Instagram function from Pynsta.  In order to do so, write the following:
+
+> from pynsta.pysta import Insta 
+### After doing so, in order for any of Pynstas Instagrams functions to work, you must also login.  To do so type:
+> Insta.login('username', 'password')
+
+### After doing both of those two steps
