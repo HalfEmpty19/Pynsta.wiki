@@ -41,5 +41,37 @@ Currently Pynsta can only be used with Instagram, but creating features for othe
 **If you want to utilize an array that contains all of the logged-in user's followers, type**
 > Insta.get_followers()
 
-**If you want 
+**If you want to optionally unfollow users who don't follow you back, type**
+> Insta.follow_unfollow()
+
+** This will prompt you in console about whether or not you wish to unfollow a user who does not follow you back until the list of all users who don't follow you back has been cycled through.  Answers yes, Yes, ya or Ya will work for unfollowing the user, otherwise the user will stay followed.**
+##
+**If you want to unfollow every user that doesn't follow you back, type**
+> Insta.follow_unfollow_all()
+
+**If you want to deny all requests to follow you, type**
+> Insta.deny_all_follow_requests()
+
+**If you want to accept all requests to follow you, type**
+> Insta.accept_all_follow_requests()
+
+**If you want to get all of a user's images who: either you follow or has a public account, type**
+> Insta.get_user_images('name_of_user', 'number_of_images', 'where_you_want_saved')
+
+For the command to get a user's images, if there is a video, it will also count as an image(IE: the shown part of the video prior to it being played will be gotten).  Also, the number of images will go from 1-x, where x is the number you entered.  Be aware, large image quantities will cause this command to take a long time.  Finally, if you want the images to be saved to whatever directory you have open type None.  If the number of images you request is greater than their number of posts, the program will still operate and get the maximum amount of images.  If ran through terminal, the images will be saved in preview on mac.  To easily find the images, type the name of the user into finder as the images are named "{name_of_user}image{x}.png"
+
+**If you want to like a user's posts, with the user being either someone you follow or someone with a public account, in bulk, type**
+> Insta.like_user_posts('username', 'number_of_posts')
+
+Much like the get_user_images command, this will go from post 1-x, where x is the chosen number.  Another thing similar to the get_user_images is that if the inputted number of posts to like is greater than the number of posts on the account, the program will like the maximum amount possible and then simply progress.
+
+**Finally, if you want to unlike all of a users posts that you had previously liked, type**
+Instagram.unlike_user_posts('username', 'number_of_posts')
+
+unlike_user_posts operates in the same manner that like_user_posts, except instead of liking posts it unlikes them if they had previously been liked by you.
+
+
+## Still confused by how it works?
+### Here is an image to show you an example involving some of the above commands!
+
 
