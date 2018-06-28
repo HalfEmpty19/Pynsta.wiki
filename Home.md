@@ -15,4 +15,4 @@ Currently Pynsta can only be used with Instagram, but creating features for othe
 ## Instagram:
 
 ### The first step to work with Pynsta is to import the Instagram function from Pynsta.  In order to do so, write the following:
-> ###from pynsta.pysta import Insta  
+####> from pynsta.pysta import Insta  
