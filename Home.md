@@ -74,8 +74,11 @@ unlike_user_posts operates in the same manner that like_user_posts, except inste
 ## Still confused by how it works?
 ### Below is an example to show you some code to help you get a better idea of how it works!
 
-< from pynsta.pysta import Insta
-< Insta.login('username', 'hunter2')
-< Insta.get_followings()
-< Insta.like_user_posts('github', '50')
+> from pynsta.pysta import Insta
+
+> Insta.login('username', 'hunter2')
+
+> Insta.get_followings()
+
+> Insta.like_user_posts('github', '50')
 
