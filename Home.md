@@ -18,6 +18,28 @@ Currently Pynsta can only be used with Instagram, but creating features for othe
 
 > from pynsta.pysta import Insta 
 ### After doing so, in order for any of Pynstas Instagrams functions to work, you must also login.  To do so type:
-> Insta.login('username', 'password')
+> Insta.login('yourusername', 'yourpassword')
 
-### After doing both of those two steps
+### After doing both of the two above steps, you are now able to delve into Pynsta's current Instagram capabilities.
+
+**If you want to bring the headless ChromeDriver back to the logged-in user's profile, type**
+> Insta.to_profile()
+
+**If you want to fully expand the dropdown that contains all of the logged-in user's followings, type**
+> Insta.followings()
+
+**If you want to utilize an array that contains all of the logged-in user's followings, type**
+> Insta.get_followings()
+
+**which will return an array with all of a users followings**
+
+##
+
+**If you want to fully expand the dropdown that contains all of the logged-in user's followers, type**
+> Insta.followers()
+
+**If you want to utilize an array that contains all of the logged-in user's followers, type**
+> Insta.get_followers()
+
+**If you want 
+
