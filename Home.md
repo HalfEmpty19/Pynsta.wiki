@@ -66,7 +66,7 @@ For the command to get a user's images, if there is a video, it will also count 
 Much like the get_user_images command, this will go from post 1-x, where x is the chosen number.  Another thing similar to the get_user_images is that if the inputted number of posts to like is greater than the number of posts on the account, the program will like the maximum amount possible and then simply progress.
 
 **Finally, if you want to unlike all of a users posts that you had previously liked, type**
-Instagram.unlike_user_posts('username', 'number_of_posts')
+> Instagram.unlike_user_posts('username', 'number_of_posts')
 
 unlike_user_posts operates in the same manner that like_user_posts, except instead of liking posts it unlikes them if they had previously been liked by you.
 
